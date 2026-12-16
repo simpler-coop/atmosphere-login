@@ -31,4 +31,4 @@ Authentication is stubbornly hard, but we can make it simpler together, once, fo
 
 The project is early, and input is very welcome. Open an issue to share login pain points from your app, ideas for the components, or interest in adopting the package.
 
-Follow along on Bluesky: [@simplercoop.bsky.social](https://bsky.app/profile/simplercoop.bsky.social)
+Follow along on Bluesky! [@simplercoop.bsky.social](https://bsky.app/profile/simplercoop.bsky.social)
