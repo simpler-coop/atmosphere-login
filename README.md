@@ -24,7 +24,7 @@ Authentication is stubbornly hard, but we can make it simpler together, once, fo
 
 - **One distribution channel for consistent login.** Any app can adopt the same well-tested login experience instead of building its own.
 - **Adoption across the ecosystem.** We plan to open pull requests to many ATProto apps to help them switch to the shared package.
-- **Work with existing projects.** Early work is standalone so it can move fast. We'd like to explore integrating with existing packages and services such as [`atcute`](https://github.com/mary-ext/atcute) or the ATmosphere Authentication, Identity, and Permission Proxy (AIP).
+- **Work with existing projects.** Early work is standalone so it can move fast. We'd like to explore integrating with existing packages and services such as [`atcute`](https://github.com/mary-ext/atcute) or the [ATmosphere Authentication, Identity, and Permission Proxy (AIP)](https://github.com/graze-social/aip).
 - **Open source and community-driven.** We want feedback, real adoption stories, and contributions from developers across the Atmosphere.
 
 ## Contributing
